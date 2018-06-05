@@ -5,7 +5,7 @@ git clone https://github.com/Team-Hycon/xmrig-amd.git
 cd xmrig-amd
 mkdir build
 cd build
-cmake ..
+cmake .. -DCMAKE_C_COMPILER=gcc-5 -DCMAKE_CXX_COMPILER=g++-5
 make
 ```
 
