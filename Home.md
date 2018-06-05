@@ -1,0 +1,5 @@
+* [Build instructions](https://github.com/Team-Hycon/xmrig-amd/wiki/Build)
+    * [Ubuntu](https://github.com/Team-Hycon/xmrig-amd/wiki/Ubuntu-Build)
+    * [Windows](https://github.com/Team-Hycon/xmrig-amd/wiki/Windows-Build)
+    * [OS X](https://github.com/Team-Hycon/xmrig-amd/wiki/OS-X-Build)
+* [Threads](https://github.com/Team-Hycon/xmrig-amd/wiki/Threads)
