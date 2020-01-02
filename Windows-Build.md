@@ -10,6 +10,18 @@ mkdir build
 cd build
 cmake .. -G "Visual Studio 15 2017 Win64" -DXMRIG_DEPS=c:\xmrig-deps\msvc2017\x64
 ```
+
+### Microsoft Visual Studio 2019
+
+Download the prebuilt dependencies for VS2019 from https://github.com/xmrig/xmrig-deps/releases.
+
+Go to directory with source, then:
+```
+mkdir build
+cd build
+cmake .. -G "Visual Studio 16 2019" -A x64 -DXMRIG_DEPS=c:\xmrig-deps\msvc2019\x64 -DWITH_HTTPD=OFF
+```
+
 It will create Visual Studio Solution file **xmrig-amd.sln**. Don't forget change Debug to Release build.
 
 ## Additional CMake options
